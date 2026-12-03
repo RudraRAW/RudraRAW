@@ -1,31 +1,29 @@
-Hi there, I'm Rudra 👋
+Hey, I'm Rudra 👋
 
-🎓 First-year BTech CSE student
-💻 Learning Python and Web Development
-🤖 Exploring Artificial Intelligence and AI tools
-🚀 Building projects and improving one step at a time
+I'm a first-year BTech CSE student who loves exploring technology, solving problems, and turning ideas into projects.
 
-About Me
+I'm currently learning, experimenting, and figuring out how things work, one project at a time.
 
-- 🌱 Currently learning Python, HTML, and CSS
-- 🧠 I enjoy problem-solving and learning new things
-- 🛠️ Working on my coding skills and personal projects
-- 🎯 My goal is to build useful technology that solves real problems
+What I'm Learning
+- Web Development (Frontend & Backend)
+- Python & Object-Oriented Programming
+- AI and Prompt Engineering
+- UI/UX Design
 
-Languages and Technologies I'm Learning
+What I'm Working On
+- **ELDIO** – A platform focused on making everyday support and coordination easier for senior citizens.
+- Personal web development projects and experiments.
+- Exploring AI tools and finding ways to build useful things with them.
 
-- Python
-- HTML
-- CSS
-- Git and GitHub
+A Little More About Me
+- I enjoy solving puzzles, especially Rubik's Cubes.
+- Fitness and gym are a big part of my routine.
+- I love learning things that challenge how I think.
+- Always curious about what's next in technology.
 
-Projects
+Currently
+Learning new things, building projects, making mistakes, and getting better at what I do.
 
-- ELDIO — A senior citizen coordinator app concept
-- More projects coming as I learn!
+---
 
-A Little About Me
-
-I believe consistent effort and curiosity can turn ideas into reality. I'm here to learn, build, and grow as a developer.
-
-Thanks for visiting my profile! 😊
+Still learning. Still building. Just getting started.*
