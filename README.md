@@ -16,7 +16,9 @@ Northstar	In progress. More soon.
 🧩 Outside Coding
 <br/>
 💪 Fitness and the gym, a daily part of my routine
+<br/>
 🧩 Solving puzzles, especially Rubik's Cubes
+<br/>
 ⚡ Upgrading my life, a little every day
 <br/>
 <br/>
